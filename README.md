@@ -1,1 +1,1 @@
-# Git & GitHub 101 - 12 Aralik 2026
+# Git & GitHub 101 - 12 Aralık 2026
